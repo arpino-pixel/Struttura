@@ -1,0 +1,64 @@
+\documentclass[a4paper, amsfonts, amssymb, amsmath, reprint, showkeys, nofootinbib, twoside]{revtex4-1}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[colorinlistoftodos, color=green!40, prependcaption]{todonotes}
+\usepackage[pdftex, pdftitle={Article}, pdfauthor={Author}]{hyperref} % For hyperlinks in the PDF
+%\setlength{\marginparwidth}{2.5cm}
+\usepackage{bm}
+\usepackage{physics} % per i ket e i bra...
+\usepackage{stfloats}
+\fnbelowfloat
+
+\bibliographystyle{apsrev4-1}
+\begin{document}
+\title{Effetto Zeeman}
+
+\author{Mattia Arpino}
+    \affiliation{University of Pavia, Instituto di Fisica, Pavia, PV, Italia}
+
+\date{\today} % Leave empty to omit a date
+
+\begin{abstract}
+\end{abstract}
+
+\keywords{first keyword, second keyword, third keyword}
+
+
+\maketitle
+
+\input{sections/Introduzione.tex}  %I believe leaving the sections in separate files is more organized, change it if you desire 
+\input{sections/UnitàEOrdiniDiMisura.tex}
+\input{sections/Hamiltoniana.tex}
+\input{sections/PrimoCaso.tex}
+\input{sections/SecondoCaso.tex}
+\input{sections/TerzoCaso.tex}
+\input{sections/IlTeoremaDiProiezione.tex}
+\input{sections/EffettoZeemanCampoDebole.tex}
+
+\appendix
+\input{sections/appendix.tex}
+
+\begin{thebibliography}{4}
+\bibitem{Griffiths}
+D. J. Griffiths,
+\textit{Introduction to Electrodynamics}
+(Cambridge University Press, Cambridge, 2017).
+
+\bibitem{Fleming}
+A. Bobrinha,
+Revista Brasileira de Lorem Ipsum \textbf{23},
+179 (2002).
+
+\bibitem{Feynman}
+R. P. Feynman, R. B. Leighton and M. Sands,
+\textit{Lições de Física de Feynman}
+(Editora Bookman, Porto Alegre, 2008).
+
+\bibitem{Link}
+https://bohr.physics.berkeley.edu/classes/221/1112/notes/hyperfine.pdf
+\end{thebibliography}
+
+\appendix*
+\input{sections/appendix1.tex}
+
+\end{document}

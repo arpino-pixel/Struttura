@@ -1,0 +1,55 @@
+\section{Circa i momenti magnetici di dipolo}
+Iniziamo a considerare i termini di potenziale nel caso della magnetostatica classica, per poi cercare di estendere i risultati al caso quantistico.
+Il potenziale vettore è generato dal momento magnetico secondo la formula
+\begin{align*}
+\mathbf{A}(\mathbf{r}) = \frac{\boldsymbol{\mu}\times \mathbf{r}}{r^3} = -\,\boldsymbol{\mu}\times \nabla \frac{1}{r}
+\end{align*}
+Nel caso di un dipolo mangetico puntiforme, bisogna prestare particolare attenzione a cosa accade nell' origine. Per fare ciò consideriamo il campo e il potenziale vettore come generati da una sfera piccola di raggio a. Ricoridamoci che la magnetizzazione $\bm{M}$ è il momento magnetico su unita di volume, quindi
+\begin{equation*}
+  \bm{\mu} = V \bm{M}
+\end{equation*}
+Questo modello produce campi ben definiti in tutto lo spazio, proseguiamo poi portando $a \to 0$ 
+\begin{align*}
+  \bm{A}(\bm{r}) = \bm{M}\times \left[-\nabla \int_{vol} d^3 \bm{r}'\left(\frac{1}{|\bm{r}-\bm{r}'|}\right)\right]
+\end{align*}
+Per evitare di calcolare questo integrale brutto, usiamo un trucchetto gia visto nel corso di Elettromagnetismo I:
+\begin{equation*}
+  \Phi (\bm{r}) =  \int_{vol} d^3 \bm{r}'\left(\frac{1}{|\bm{r}-\bm{r}'|}\right)
+\end{equation*}
+questo è esattamente il potenziale prodotto da una sfera uniformemente carica con densità unitaria, per cui
+\begin{equation*}
+  {A}(\bm{r}) = \bm{M} \times \bm{E}
+\end{equation*}
+con $\bm{E}$ il campo elettrostatico di una sfera con densità uniforme di raggio a.
+\begin{align*}
+  -\nabla \int_{\mathrm{vol}} d^3 \mathbf{r}^{\prime}\left(\frac{1}{\left|\mathbf{r}-\mathbf{r}^{\prime}\right|}\right)=\frac{\mathbf{r}}{r^3} \times \begin{cases}\frac{4 \pi}{3} r^3, & r<a, \\ \frac{4 \pi}{3} a^3, & r>a\end{cases}
+\end{align*}
+Quindi alla fine otteniamo 
+\begin{align*}
+  \mathbf{A}(\mathbf{r})=\boldsymbol{\mu} \times \mathbf{r} \begin{cases}\frac{1}{a^3}, & r<a \\ \frac{1}{r^3}, & r>a\end{cases}
+\end{align*}
+La solzuione esterna è identica a quella del dipolo puntiforme, risultato coerente con il fatto che non si riesce a distinguire da fuori.
+Possiamo introdurre la seguente funzione per esprimere il potenziale vettore e il campo magnetico con un unica equazione.
+\begin{align*}
+  \Delta(r)= \begin{cases}\frac{1}{a^3}, & r<a, \\ 0, & r>a,\end{cases}
+\end{align*}
+e 
+\begin{align*}
+  f(r)= \begin{cases}0, & r<a, \\ 1, & r>a .\end{cases}
+\end{align*} 
+Allora possiamo scrivere
+\begin{align*}
+  \mathbf{A}(\mathbf{r})=(\boldsymbol{\mu} \times \mathbf{r})\left[\Delta(r)+\frac{f(r)}{r^3}\right]
+\end{align*}
+e 
+\begin{align*}
+  \mathbf{B}(\mathbf{r})=\boldsymbol{\mu} \cdot\left[2 \Delta(r) \mathbf{I}+f(r) \frac{\mathrm{\mathbf{T}}}{r^5}\right],
+\end{align*}
+a questo punto prendendo il limite per $a\to 0$ otteniamo il campo e il potenziale vettore per il dipolo puntiforme
+\begin{align*}
+  \lim _{a \rightarrow 0} \Delta(r)=\frac{4 \pi}{3} \delta(\mathbf{r}) .
+\end{align*}
+e 
+\begin{align*}
+  \lim _{a\to 0} f(r) = 1
+\end{align*}

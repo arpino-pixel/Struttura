@@ -1,0 +1,57 @@
+\section{Il Calcolo Perturbativo}
+Nell' Hamiltoniana compare il prodotto scalare tra i momenti angolari, questo implica che una rotazione generata da $J_z$ o da $I_z$ non porta alla stessa Hamiltoniana; cioè l' hamiltoniana non è invariante sotto rottazioni singole della parte elettronica o della parte nucleare.
+\begin{align*}
+  \bm{I}\cdot \bm{J} & \mapsto \bm{I}\cdot (R\bm{J}) \neq   \bm{I}\cdot \bm{J} \\\\
+  \bm{I}\cdot \bm{J} & \mapsto (R\bm{I})\cdot \bm{J} \neq   \bm{I}\cdot \bm{J} 
+\end{align*}
+tuttavia notiamo che il prodotto scalare è invariante sotto rotazioni globali 
+\begin{equation*}
+  \bm{I}\cdot \bm{J} \mapsto (R\bm{I})\cdot (R\bm{J}) =   \bm{I}\cdot \bm{J} 
+\end{equation*}
+le quali sono generate da 
+\begin{equation*}
+  \bm{F}  = \bm{I} + \bm{J}
+\end{equation*}
+Questo porta alla necessità di introdurre nuovi numeri quantici per descivere gli stati accoppiati 
+\begin{equation*}
+  \ket{nlj;fm_f} = \sum _{m_j,m_j}\ket{nlj;m_jm_i}\bra{nlj,m_jm_i} \ket{nlj,fm_f}
+\end{equation*}
+Allora per trovare le correzione all' energia, abbiamo che
+\begin{equation*}
+  \Delta E = \bra{fm_f} H_1 \ket{fm_f}
+\end{equation*}
+Valutiamo adesso questi elementi di matrice per il caso $\ell \neq 0$. Mettendo tutto insieme ciò che si ottiene è
+\begin{equation*}
+  \Delta E=k\left\langle n \ell j f m_f\right| \mathbf{I} \cdot \mathbf{G}\left|n \ell j f m_f\right\rangle
+\end{equation*}
+con
+\begin{equation*}
+\mathbf{G}=\frac{\mathbf{L}}{r^3}+\frac{\mathrm{T} \cdot \mathbf{S}}{r^5}=\frac{\mathbf{L}}{r^3}+\frac{3 \mathbf{r}(\mathbf{r} \cdot \mathbf{S})-r^2 \mathbf{S}}{r^5}  
+\end{equation*}
+con $\bm{G}$ un operatore vettoriale puramente elettronico. Usando il teorema di proiezione, che ci dice che un' operatore come $\bm{G}$, impaninato tra autostati di $J^2$ può essere sostituito con un operatore proporzionale a $\bm{J}$:
+\begin{equation*}
+  \mathbf{G} \rightarrow \frac{(\mathbf{G} \cdot \mathbf{J}) \mathbf{J}}{j(j+1)}
+\end{equation*}
+Quindi
+\begin{equation*}
+  \Delta E=\frac{k}{j(j+1)}\left\langle n \ell j f m_f\right|(\mathbf{I} \cdot \mathbf{J})(\mathbf{J} \cdot \mathbf{G})\left|n \ell j f m_f\right\rangle 
+\end{equation*}
+Adesso cerchiamo di semplificare i prodotto scalari
+\begin{equation*}
+  \mathbf{I} \cdot \mathbf{J}=\frac{1}{2}\left(F^2-J^2-I^2\right)
+\end{equation*}
+e usando il fatto che $\bm{r}\cdot \bm{J} = \bm{r}\cdot \bm{S}$
+\begin{equation*}
+  \mathbf{G} \cdot \mathbf{J}=\frac{L^2}{r^3}+\frac{3(\mathbf{r} \cdot \mathbf{S})^2-r^2 S^2}{r^5}
+\end{equation*}
+Semplificando ulteriormente si trova che 
+\begin{equation*}
+  \mathbf{G} \cdot \mathbf{J}=\frac{L^2}{r^3}
+\end{equation*}
+e quindi le correzioni iperfini magnetiche sono
+\begin{equation*}
+  \Delta E=k \frac{f(f+1)-j(j+1)-i(i+1)}{2 j(j+1)} \ell(\ell+1)\left\langle\frac{1}{r^3}\right\rangle
+\end{equation*}
+
+
+

@@ -1,0 +1,43 @@
+\section{L' Hamiltoniana e i termini trascurabili}
+In unità atomiche, l' Hamiltoniana dell' elettrone in atomi a singolo elettrone diventa
+\begin{equation*}
+  H = \frac{1}{2}\left(\bm{p}+\alpha \bm{A} \right) ^2 + V(r) + H_{FS} + \alpha \bm{B}\cdot \bm{S}
+\end{equation*}
+dove la carica dell' elettrone è $q=-1$. Assumiamo che ci sia un cambo magnetico uniforme diretto come 
+\begin{equation*}
+  \bm{B} = B \hat{\bm{z}}
+\end{equation*}
+e prendiamo il gauge
+\begin{equation*}
+  \mathbf{A}=\frac{1}{2} \mathbf{B} \times \mathbf{r}
+\end{equation*}
+che sarebbe il gauge di Coulomb per cui $\nabla \cdot \bm{A} = 0$. Questo implica che
+\begin{equation*}
+  [\bm{p},\bm{A}] = 0
+\end{equation*}
+In questo gauge espandiamo il termine cinetico in tre termini 
+\begin{equation*}
+  T=\frac{1}{2}(\mathbf{p}+\alpha \mathbf{A})^2=\frac{p^2}{2}+\alpha \mathbf{p} \cdot \mathbf{A}+\frac{\alpha^2}{2} A^2=T_1+T_2+T_3
+\end{equation*}
+Il secondo termine descrive l' interazione tra il campo magnetico e il momento angolare orbitale
+\begin{equation*}
+  T_2=\frac{\alpha}{2} \mathbf{p} \cdot(\mathbf{B} \times \mathbf{r})=\frac{\alpha}{2} \mathbf{B} \cdot \mathbf{L},
+\end{equation*}
+Il terzo termine può essere scritto come
+\begin{equation*}
+  T_3=\frac{\alpha^2}{8}B^2r^2 \sin^2\theta=\frac{\alpha^2}{8} B^2\left(x^2+y^2\right)
+\end{equation*}
+Stimando gli ordini di grandezza dei tre termini, in unità atomiche prendendo campi magnetici dell' ordine di $10^{-2}$
+\begin{equation*}
+\frac{T_2}{T_1} \simeq \frac{\alpha BL}{p^2} \simeq \alpha B \simeq 10^{-4}
+\end{equation*}
+Allo stesso modo anche il rapporto tra $T_3$ e $T_2$ è dello stesso ordine. Il termine $T_2$ è dello stesso ordine del termine di interazione del campo magnetico con lo spin. Presi insieme, questi due termini formano quella che viene chiamata Hamiltoniana di Zeeman
+\begin{equation*}
+  H_Z=\frac{\alpha}{2} \mathbf{B} \cdot(\mathbf{L}+2 \mathbf{S})=\frac{\alpha}{2} B\left(L_z+2 S_z\right) 
+\end{equation*}
+Il 2 che moltiplica lo spin è semplicemente il fattore g dell' elettrone, che indica differenti tipi di momenti angolari producono momenti magnetici in diverse proporzioni.
+L' ordine di grandezza di $H_Z$ è circa lo stesso di $T_2$. In generale possiamo modificare il campo magnetico esterno per porci nelle condizioni in cui $H_Z \ll H_{FS}$ oppure $H_Z \gg H_{FS}$. Oltre a modificare l' intensità del campo magnetico è possibile anche spostarsi in livelli eccitati dove l' interazione fine è più piccola. Per quanto riguarda il termine $T_3$ è talmente piccolo che ci è consentito trascurarlo in queste note. L' Hamiltoniana risultante allora è
+\begin{equation*}
+  H = \frac{p^2}{2}+V(r)+H_{FS}+H_Z
+\end{equation*}
+

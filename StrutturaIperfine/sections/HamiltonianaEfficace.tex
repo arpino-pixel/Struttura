@@ -1,0 +1,27 @@
+\section{Hamiltoniana efficace}
+Nella sezione precedente è stata presentata una derivazione microscopica delle correzioni ai livelli, una trattazione più semplice (basata sui risultati precedenti) consiste nel considerare l' Hamiltoniana efficace del sistema
+\begin{equation*}
+  H_{\mathrm{hfs}}^{\mathrm{eff}}=a_J \mathbf{I} \cdot \mathbf{J} = - \mu_N g_N \mathbf{h}_{eff} \cdot \bm{I}
+\end{equation*}
+Il campo efficace si può dividire in tre contributi: uno di momento angolare orbitale dell' elettrone; uno dovuto allo spin dell' elettrone e infine un contributo di contatto (che possiamo pensarlo come l' analogo del termine di Darwin). 
+\begin{equation*}
+  \mathbf{h}_{\text {eff }} \sim \underbrace{\frac{\mathbf{L}}{r^3}}_{\text {orbitale }}+\underbrace{\frac{3 \mathbf{r}(\mathbf{r} \cdot \mathbf{S})-r^2 \mathbf{S}}{r^5}}_{\text {spin-dipolare }}+\underbrace{\frac{8 \pi}{3} \mathbf{S} \delta(\mathbf{r})}_{\text {contatto di Fermi }}
+\end{equation*}
+Notiamo che
+\begin{align*}
+  a_j=\frac{2 \mu_B \gamma_N \hbar}{j(j+1)}\left\langle j m_j\right| \frac{\mathbf{l} \cdot \mathbf{j}}{r^3}+\frac{3(\mathbf{r} \cdot \mathbf{s})(\mathbf{r} \cdot \mathbf{j})-r^2(\mathbf{s} \cdot \mathbf{j})}{r^5}\\+\frac{8 \pi}{3} \mathbf{s} \cdot \mathbf{j} \delta(\mathbf{r})\left|j m_j\right\rangle
+\end{align*}
+che si può semplificare in 
+\begin{equation*}
+  a_j=\frac{2 \mu_B \gamma_N \hbar}{j(j+1)}\langle l, s, j| \frac{l^2}{r^3}+\frac{8 \pi}{3} \mathbf{s} \cdot \mathbf{j} \delta(\mathbf{r})|l, s, j\rangle 
+\end{equation*}
+Volendosi collegare alla sezione precedente, avevamo che 
+\begin{equation*}
+  a_j=\frac{k}{j(j+1)}\left\langle n \ell j m_j\right| \mathbf{G} \cdot \mathbf{J} + \frac{8 \pi}{3} \mathbf{S}\cdot \bm{J} \delta(\mathbf{r})\left|n \ell j m_j\right\rangle
+\end{equation*} 
+Se vogliamo stimare la costante iperfine nel caso del livello dell' idrogeno con $\ell = 0$
+\begin{align*}
+  a_j=&\frac{k}{j(j+1)}\left\langle n s j m_j\right| \frac{8 \pi}{3} \mathbf{S} \cdot \mathbf{J} \delta(\mathbf{r})\left|n s j m_j\right\rangle \\=&\frac{16 \pi}{3} \mu_B \gamma_N \hbar|\phi(0)|^2 \sim \mu_B \gamma_N \hbar \frac{Z^3}{a_0^3 n^3}
+\end{align*}
+soppravvive solo il termine di contatto di Fermi
+ 

@@ -1,0 +1,49 @@
+\section{L' Hamiltoniana e lo spazio di Hilbert}
+In queste note siamo interessati in particolare all' atomo di idrogeno o agli atomi alcalini, questi ultimi trattati nel limite di poter considerare l' elettrone ottico in un potenziale schermato dal core di elettroni.
+Usando le unità atomiche\footnote{$m_e = e = \hbar = 1$} possiamo scrivere l' hamiltoniana come
+\begin{equation*}
+  H = \frac{1}{2}\left( \bm{p} +\frac{1}{c}\bm{A}\right)^2 + V(r) + H_{FS}+ H_{Lamb} + \frac{1}{c}\footnote{} \bm{S}\cdot \bm{B}
+\end{equation*}
+Questa potrebbe essere l' Hamiltoniana dell' effetto Zeeman, tuttavia in questo caso i campi sono interni prodotti dal momento magnetico del nucleo. In questo caso dobbiamo reinterpretare $\bm{\mu}$ come un operatore che agisce su uno spazio di Hilbert, dato in termini di spin nucleare
+\begin{equation*}
+  \bm{\mu} = g_N \mu_N \bm{I}
+\end{equation*}
+Quindi dobbiamo interpretare l' Hamiltoniano come operatore che agisce sullo spazio di Hilbert 
+\begin{equation*}
+  \mathcal{H} = \mathcal{H}_{elec} \otimes \mathcal{H}_{nucl}
+\end{equation*}
+dove per la parte elettronica usiamo come base quella degli autoket $\left\{\ket{nljm_j}\right\}$\footnote{In questa notazione viene sottointeso il numero di spin $\left\{\ket{nlsjm_j}\right\}$ perchè per l' elettrone è sempre pari a 1/2}, mentre la base ovvia per la parte nucleare è $\left\{\ket{i,m_i}\right\}$. Per cui definiamo gli stati come
+\begin{equation*}
+  \ket{nljm_j}\otimes \ket{im_i} = \ket{nljim_jm_i} = \ket{nljm_jm_i} 
+\end{equation*}
+Dove sopprimiamo la i perchè è una costante (come s). Riscivendo l' hamiltoniana come $H = H_0 + H_1$ con 
+\begin{equation*}
+  H_0 = \frac{p^2}{2} + V(r) + H_{lamb} + H_{FS}
+\end{equation*}
+e
+\begin{equation*}
+ H_1 = \frac{1}{c}(\bm{p}\cdot \bm{A} + \bm{S}\cdot \nabla \times \bm{A})  
+\end{equation*}
+dove abbiamo usato il Gauge di Coulomb. Possiamo spezzare $H_1 = H_{1,orb}+H_{1,spin}$.
+\begin{align*}
+  H_{1,orb} = \frac{1}{c}\bm{p}\cdot \bm{A} =& 2\mu_B \mu_N g_N\bm{p}\cdot \bm{I} \times \bm{r} \left[\frac{4\pi}{3}\delta(\bm{r})+\frac{1}{r^3}\right]
+  \\=& 2\mu_B \mu_N g_N\bm{I}\cdot\bm{L}\left[\frac{4\pi}{3}\delta(\bm{r})+\frac{1}{r^3}\right]
+\end{align*}
+e 
+\begin{align*}
+  H_{1, \mathrm{spin}}&=2 \mu_B \mu_N g_N\left[\frac{8 \pi}{3} \delta(\mathbf{r})(\mathbf{I} \cdot \mathbf{S})+\frac{(\mathbf{I} \cdot \mathbf{T} \cdot \mathbf{S})}{r^5}\right] \\
+  &=2 \mu_B \mu_N g_N\left[\frac{8 \pi}{3} \delta(\mathbf{r})(\mathbf{I} \cdot \mathbf{S})+\frac{3(\mathbf{I} \cdot \mathbf{r})(\mathbf{S} \cdot \mathbf{r})-(\mathbf{I} \cdot \mathbf{S}) r^2}{r^5}\right]
+\end{align*}
+Notiamo che il termine $H_{1,orb}$ è una sorte di termine di interazione spin-orbita, mentre $H_{1,spin}$ è il termiine di interazione spin-spin.
+Inoltre, riguardo al tensore T.
+\begin{equation*}
+  \mathbf{T}=\left(\begin{array}{ccc}
+3 x^2-r^2 & 3 x y & 3 x z \\
+3 x y & 3 y^2-r^2 & 3 y z \\
+3 x z & 3 y z & 3 z^2-r^2
+\end{array}\right)
+\end{equation*}
+mentre in forma più compatta risulta
+\begin{equation*}
+  T_{i j}=3 r_i r_j-r^2 \delta_{i j}
+\end{equation*}

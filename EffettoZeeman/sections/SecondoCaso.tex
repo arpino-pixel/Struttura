@@ -1,0 +1,40 @@
+\section{Caso II. $H_Z\gg H_{SO}$, $H_{SO}$ non trascurabile}
+Consideriamo il caso in cui l' interazione con il campo è grande, ma non così grande da trascurare gli effetti interni all' atomo. Per cui dobbiamo considerare la nuova Hamiltoniana non perturbata 
+\begin{equation*}
+  H_0=\frac{p^2}{2 m}+V(r)+H_Z
+\end{equation*}
+con $H_{FS}$ la perturbazione. Più precisamente consideriamo solo il termine di spin-orbita, trascurando la correzione relativistica all' energia cinetica e la correzione di Darwin. Questa non è una trattazione realistica perchè i tre termini sono dello stesso ordine, ma lo facciamo per semplicità. Per il termine di spin-orbita, scriviamo 
+\begin{equation*}
+  f(r)=\frac{\alpha^2}{2} \frac{1}{r} \frac{d V}{d r}
+\end{equation*}
+per avere 
+\begin{equation*}
+  H_1=H_{\mathrm{SO}}=f(r) \mathbf{L} \cdot \mathbf{S}
+\end{equation*}
+In questo caso possiamo solo usare la base disaccopiata visto che la base accoppiata non diagonalizza $H_0$. Per cui guardiamo gli elementi di matrice
+\begin{equation*}
+  \left\langle n \ell m_{\ell} m_s\right| H_{\mathrm{SO}}\left|n \ell^{\prime} m_{\ell}^{\prime} m_s^{\prime}\right\rangle
+\end{equation*}
+Dove per gli atomi alcalini, non essendoci degenerazione nei livelli, possiamo eliminare gli apostrofi, mentre per l' idrogeno, nel caso di $n=2$ abbiamo una degenerazione di $2$. Tuttavia guardando gli elementi fuori dalla diagonale
+\begin{equation*}
+  \bra{2,1,-1,\frac{1}{2}} f(r)\bm{L}\cdot \bm{S}\ket{2,1,1,-\frac{1}{2}} = 0
+\end{equation*}
+infatti usando l' identità
+\begin{equation*}
+  \mathbf{L} \cdot \mathbf{S}=\frac{1}{2}\left(L_{+} S_{-}+L_{-} S_{+}\right)+L_z S_z 
+\end{equation*}
+notiamo che per non scomparire, l' operatore tra parentesi deve connettere stati con $\Delta m_l = 2$, ma in questo caso $\Delta m_l = 0$ o $\pm1$
+Per cui per vedere gli shift energetici, basta osservare gli elementi diagonali della matrice
+\begin{align*}
+  \Delta E&=\left\langle n \ell m_{\ell} m_s\right| f(r) \mathbf{L} \cdot \mathbf{S}\left|n \ell m_{\ell} m_s\right\rangle\\ &=m_{\ell} m_s\left\langle n \ell m_{\ell} m_s\right| f(r)\left|n \ell m_{\ell} m_s\right\rangle
+\end{align*}
+Specializzandoci al caso dell' atomo di idrogeno abbiamo
+\begin{align*}
+  \left\langle n \ell m_{\ell} m_s\right| f(r)\left|n \ell m_{\ell} m_s\right\rangle&=\left\langle n \ell m_{\ell}\right| f(r)\left|n \ell m_{\ell}\right\rangle \\&=\frac{\alpha^2}{2}\langle n \ell | \frac{1}{r^3}|n \ell \rangle,
+\end{align*}
+otteniamo così l' equazione valida solo per $\ell \neq 0$
+\begin{equation*}
+  \Delta E=\frac{\alpha^2}{2 n^3} \frac{m_{\ell} m_s}{\ell\left(\ell+\frac{1}{2}\right)(\ell+1)}=\frac{\alpha^2}{48} m_{\ell} m_s
+\end{equation*}
+nei livelli 2p dell' idrogeno.
+
